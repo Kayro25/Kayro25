@@ -21,6 +21,7 @@ Web, games, CLI tools and automation.<br /><br />
 | [**autoB**](https://github.com/Kayro25/autoB) | CLI scaffolding from reusable YAML templates. |
 | [**scrapCrypto**](https://github.com/Kayro25/scrapCrypto) | Galxe quest rankings and Telegram alerts. |
 | [**fallDetectionSystem**](https://github.com/Kayro25/fallDetectionSystem) | Camera-based fall detection with ONNX and MQTT. |
+| [**cyd-microlink**](https://github.com/Kayro25/cyd-microlink) | Tailscale for ESP32-2432S028R (CYD, ST7789, no PSRAM). Based on CamM2325/microlink (MIT). |
 
 ### Contact
 
